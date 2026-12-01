@@ -1,4 +1,4 @@
-# BPAC: How Detectable Is Regional Accent in Read Bangla?
+# BPAC: Bangla Parallel Accent Corpus
 
 **A Parallel Corpus and Its Phonetic Structure**
 
