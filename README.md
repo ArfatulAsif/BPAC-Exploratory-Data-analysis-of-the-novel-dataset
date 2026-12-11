@@ -304,7 +304,7 @@ removes generated reports.
 }
 ```
 
-Code: Zenodo [doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX) · [`CITATION.cff`](CITATION.cff)
+Code: Zenodo [doi.org/10.5281/zenodo.25104092](https://doi.org/10.5281/zenodo.25104092) · [`CITATION.cff`](CITATION.cff)
 
 ## License
 
