@@ -46,8 +46,7 @@ authors:
 
 repository-code: "https://github.com/ArfatulAsif/BPAC-Exploratory-Data-analysis-of-the-novel-dataset"
 
-# After the Zenodo release, add the code DOI here, e.g.:
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25104092"
 
 keywords:
   - Bangla
