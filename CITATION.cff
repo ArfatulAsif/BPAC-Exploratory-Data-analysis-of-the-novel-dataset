@@ -1,23 +1,22 @@
 cff-version: 1.2.0
 message: >-
-  If you use this code or the BPAC corpus, please cite the dataset as below.
-  Once the companion paper is published, please cite the paper instead.
+  If you use this code, please cite it as below. If you use the BPAC corpus,
+  please also cite the dataset (see preferred-citation).
 
 title: "BPAC: Bangla Parallel Accent Corpus — analysis code"
 type: software
-version: 0.1.0
-date-released: "2026-07-25"
+version: 1.0.0
+date-released: "2026-12-12"
 license: MIT
 
 abstract: >-
-  Analysis code accompanying the Bangla Parallel Accent Corpus (BPAC), a
-  parallel regional-accent speech corpus in which 51 native speakers from
-  eight regions of Bangladesh each read an identical 250-sentence script of
-  standard Bangla. The repository covers corpus construction and exploratory
-  analysis, cross-regional speech-to-text benchmarking, speaker-independent
-  accent classification from self-supervised embeddings, and classical
-  acoustic-phonetic measurement including forced alignment, vowel-space
-  geometry, rhythm typology, and sibilant spectral analysis.
+  Code for building, verifying and analyzing the Bangla Parallel Accent Corpus
+  (BPAC), a parallel speech corpus in which 51 native speakers from eight
+  regions of Bangladesh each read the same 250-sentence standard Bangla
+  script. The repository covers corpus description, recording–sentence
+  verification, forced alignment, speaking rate, F0 and signal-quality
+  measurement, speech recognition benchmarking, and further accent analyses
+  using self-supervised embeddings and acoustic-phonetic measurements.
 
 authors:
   - family-names: "Asif"
@@ -26,14 +25,29 @@ authors:
     orcid: "https://orcid.org/0009-0002-5032-2895"
     affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
     country: BD
+  - family-names: "Khan"
+    given-names: "Unayes Ahmed"
+    email: "unayeskhan.0808@gmail.com"
+    orcid: "https://orcid.org/0009-0006-8711-4159"
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+    country: BD
+  - family-names: "Joy"
+    given-names: "Sanjoy Das"
+    email: "sanjoy.cse20@gmail.com"
+    orcid: "https://orcid.org/0009-0000-3319-4540"
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+    country: BD
+  - family-names: "Rahman"
+    given-names: "M. Shahidur"
+    email: "rahmanms@sust.edu"
+    orcid: "https://orcid.org/0000-0001-5635-4105"
+    affiliation: "Department of Computer Science and Engineering, Shahjalal University of Science and Technology"
+    country: BD
 
-repository-code: "https://github.com/ArfatulAsif/Thesis-BPAC-Exploratory-Data-analysis-of-the-novel-dataset"
-url: "https://huggingface.co/datasets/ArfatulAsif/BPAC"
+repository-code: "https://github.com/ArfatulAsif/BPAC-Exploratory-Data-analysis-of-the-novel-dataset"
 
-identifiers:
-  - type: doi
-    value: "10.57967/hf/10299"
-    description: "The BPAC corpus on the Hugging Face Hub"
+# After the Zenodo release, add the code DOI here, e.g.:
+# doi: "10.5281/zenodo.XXXXXXX"
 
 keywords:
   - Bangla
@@ -41,54 +55,34 @@ keywords:
   - speech corpus
   - parallel corpus
   - regional accent
-  - dialectometry
   - acoustic phonetics
   - automatic speech recognition
   - accent conversion
+  - voice conversion
   - low-resource language
 
-# Cite the dataset until the companion paper is published. Swap this block
-# for the `type: article` entry at the bottom of the file once the paper has
-# a venue and DOI.
 preferred-citation:
-  type: dataset
+  type: data
   title: "BPAC: Bangla Parallel Accent Corpus"
   authors:
     - family-names: "Asif"
       given-names: "Arfatul Islam"
       orcid: "https://orcid.org/0009-0002-5032-2895"
+    - family-names: "Khan"
+      given-names: "Unayes Ahmed"
+      orcid: "https://orcid.org/0009-0006-8711-4159"
+    - family-names: "Joy"
+      given-names: "Sanjoy Das"
+      orcid: "https://orcid.org/0009-0000-3319-4540"
+    - family-names: "Rahman"
+      given-names: "M. Shahidur"
+      orcid: "https://orcid.org/0000-0001-5635-4105"
   year: 2026
   publisher:
     name: "Hugging Face"
   doi: "10.57967/hf/10299"
   url: "https://huggingface.co/datasets/ArfatulAsif/BPAC"
   license: CC-BY-NC-4.0
-  notes: >-
-    Dataset accompanying a manuscript in preparation, "BPAC: How Detectable
-    is Regional Accent in Read Bangla? A Parallel Corpus and its Phonetic
-    Structure." Cite this dataset directly until the companion paper is
-    published.
 
-# ---------------------------------------------------------------------------
-# TODO on publication: replace the `preferred-citation` block above with the
-# entry below, filling in the full author list, journal, volume, pages, DOI.
-#
-# preferred-citation:
-#   type: article
-#   status: in-preparation          # -> submitted -> in-press -> (remove)
-#   title: "BPAC: How Detectable is Regional Accent in Read Bangla? A Parallel Corpus and its Phonetic Structure"
-#   authors:
-#     - family-names: "Asif"
-#       given-names: "Arfatul Islam"
-#       orcid: "https://orcid.org/0009-0002-5032-2895"
-#     # add remaining co-authors to match the published byline
-#   year: 2026
-#   journal: ""
-#   volume:
-#   start:
-#   end:
-#   doi: ""
-# ---------------------------------------------------------------------------
-
-# TODO: update `repository-code` if the GitHub repo is renamed to `bpac`;
-#       GitHub redirects the old URL, so nothing breaks in the interim.
+# When a paper describing the corpus is published, replace preferred-citation
+# with a `type: article` entry (authors, title, journal, year, volume, DOI).
